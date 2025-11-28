@@ -58,11 +58,7 @@ If you want to do a one-time migration and then manage the wiki separately:
    git add .
    git commit -m "Initial wiki migration from repository
 
-   Migrated all documentation from /wiki directory to GitHub Wiki
-
-   🤖 Generated with Claude Code
-
-   Co-Authored-By: Claude <noreply@anthropic.com>"
+   Migrated all documentation from /wiki directory to GitHub Wiki"
 
    git push origin master
    ```
@@ -134,7 +130,7 @@ jobs:
             git add .
             git commit -m "Sync wiki from repository
 
-            🤖 Automated sync from main branch
+            Automated sync from main branch
 
             Co-Authored-By: github-actions[bot] <github-actions[bot]@users.noreply.github.com>"
             git push origin master
